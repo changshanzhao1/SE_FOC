@@ -1,0 +1,26 @@
+# Keil build output
+**/MDK-ARM/*/*.axf
+**/MDK-ARM/*/*.hex
+**/MDK-ARM/*/*.bin
+**/MDK-ARM/*/*.map
+**/MDK-ARM/*/*.lst
+**/MDK-ARM/*/*.o
+**/MDK-ARM/*/*.obj
+**/MDK-ARM/*/*.crf
+**/MDK-ARM/*/*.d
+**/MDK-ARM/*/*.dep
+**/MDK-ARM/*/*.lnp
+**/MDK-ARM/*/*.htm
+**/MDK-ARM/*/*.build_log.htm
+**/MDK-ARM/*/*.sct
+
+# Keil per-user state
+**/*.uvguix.*
+**/*.uvoptx
+
+# MATLAB/Simulink generated cache and build directories
+slprj/
+*_ert_rtw/
+*.slxc
+*.asv
+*.autosave
